@@ -132,7 +132,7 @@ export function Trust() {
 			<Beat label="The challenge">
 				<Copy>
 					We couldn’t keep adding agents. The plan’s commercial and Medicare
-					Advantage members had never heard of us, and they declined for reasons
+					Advantage members had never heard of us. Candidates in our previous campaigns declined for reasons
 					that had nothing to do with technology: 42.1% were happy with what they
 					had, 10% didn’t see their condition as a problem, and 7.7% wanted to ask
 					a spouse or doctor first.
@@ -142,7 +142,7 @@ export function Trust() {
 				<Copy>
 					I had designed and engineered nearly all of our enrollment touchpoints,
 					but they were deployed one at a time, or in combinations chosen by gut
-					rather than by a strategy anyone could explain. I connected them into
+					rather than by a strategy based on evidence. I connected them into
 					one journey, with each phase answering one obstacle to enrollment.
 				</Copy>
 				<ul className="clean">
