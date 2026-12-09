@@ -107,7 +107,7 @@ export const companies: Record<string, CompanyConfig> = {
     },
     resume: '/resumes/C-Stavridis_APFM_Resume.pdf', // match your path convention
     cover_letter: '/cover-letters/C-Stavridis_APFM_Cover-Letter.pdf',
-    featuredSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app', 'sqshbook'],
+    featuredSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app', 'sqshbook', 'fracta'],
     featuredProjects: ['caresignal-member-enrollment'],
     heroSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app'],
     role: 'pd',
