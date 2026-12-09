@@ -97,6 +97,29 @@ export function sealNameOf(company: CompanyConfig): string {
 // these, so their seals currently fall back to the Hansa Yellow default.
 // `seal` is intentionally unset everywhere for now — see RotatingSeal.
 export const companies: Record<string, CompanyConfig> = {
+  simplify_jobs: {
+    name: 'Simplify Jobs',
+    seal_name: 'Simplify',
+    // salutation unset → defaults to "Hey! Simplify"
+    salutation_colors: {
+      foreground_color: 'rgb(12, 48, 58)', // deep teal (nav buttons)
+      background_color: 'rgb(130, 222, 239)', // hero-ring cyan; APCA Lc 73.5
+    },
+    resume: '/resumes/C-Stavridis_Simplify-Jobs_Resume.pdf', // CHECK path
+    featuredSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app', 'sqshbook', 'fracta'],
+    featuredProjects: ['caresignal-member-enrollment'],
+    heroSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app'],
+    role: 'pd',
+    colors: {
+      brand: 'rgb(11, 88, 104)', // "Join now" button teal; white on top Lc 92.2, as text on white Lc 87.5
+      light: 'rgb(204, 246, 255)', // pale cyan
+      dark: 'rgb(12, 48, 58)', // deep teal
+    },
+    seal: {
+      foreground_color: 'rgb(130, 222, 239)', // hero-ring cyan
+      background_color: 'rgb(0, 21, 33)', // footer navy; APCA Lc 77.6
+    },
+  },
   oop: {
     name: 'Out-Of-Pocket Health',
     seal_name: 'OOP Health',
