@@ -97,7 +97,29 @@ export function sealNameOf(company: CompanyConfig): string {
 // these, so their seals currently fall back to the Hansa Yellow default.
 // `seal` is intentionally unset everywhere for now — see RotatingSeal.
 export const companies: Record<string, CompanyConfig> = {
-  apfm: {
+  rula: {
+    name: 'Rula',
+    // salutation unset → defaults to "Hey! Rula"
+    salutation_colors: {
+      foreground_color: 'rgb(255, 255, 255)',
+      background_color: 'rgb(70, 33, 158)', // --btn-primary-bg; APCA Lc 97.8
+    },
+    resume: '/resumes/C-Stavridis_Rula_Resume.pdf', // match your path convention
+    cover_letter: '/cover-letters/C-Stavridis_Rula_Cover-Letter.pdf',
+    featuredSlugs: ['caresignal-clinician-app', 'caresignal-member-enrollment', 'sqshbook', 'fracta'],
+    featuredProjects: ['caresignal-clinician-app'],
+    heroSlugs: ['caresignal-clinician-app', 'caresignal-member-enrollment'],
+    role: 'pd',
+    colors: {
+      brand: 'rgb(70, 33, 158)', // --btn-primary-bg, Rula's primary purple
+      light: 'rgb(233, 229, 255)', // --border-color / --color-0, pale lavender
+      dark: 'rgb(41, 21, 81)', // --bg-color, deep purple
+    },
+    seal: {
+      foreground_color: 'rgb(18, 51, 49)', // --primary-color-60, dark teal
+      background_color: 'rgb(183, 226, 224)', // --primary-color-30, mint; APCA Lc 78.2, WCAG 9.7:1
+    },
+  },  apfm: {
     name: 'A Place for Mom',
     seal_name: 'APFM',
     // salutation unset → defaults to "Hey! A Place for Mom"
