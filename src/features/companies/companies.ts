@@ -88,6 +88,29 @@ export type CompanyConfig = {
 // these, so their seals currently fall back to the Hansa Yellow default.
 // `seal` is intentionally unset everywhere for now — see RotatingSeal.
 export const companies: Record<string, CompanyConfig> = {
+  apfm: {
+    name: 'A Place for Mom',
+    // salutation unset → defaults to "Hey! A Place for Mom"
+    salutation_colors: {
+      foreground_color: 'rgb(255, 255, 255)',
+      background_color: 'rgb(51, 79, 169)', // --rebrand-blue-800; APCA Lc 90.3
+    },
+    resume: '/resumes/C-Stavridis_APFM_Resume.pdf', // match your path convention
+    cover_letter: '/cover-letters/C-Stavridis_APFM_Cover-Letter.pdf',
+    featuredSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app', 'sqshbook'],
+    featuredProjects: ['caresignal-member-enrollment'],
+    heroSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app'],
+    role: 'pd',
+    colors: {
+      brand: 'rgb(79, 106, 197)', // --rebrand-blue-500, APFM's most-used brand blue
+      light: 'rgb(230, 240, 255)', // --rebrand-cornflower-bg
+      dark: 'rgb(31, 48, 102)', // --rebrand-blue-900
+    },
+    seal: {
+      foreground_color: 'rgb(51, 51, 51)', // CTA text
+      background_color: 'rgb(245, 194, 113)', // gold CTA ("Search" button); APCA Lc 68.3, WCAG 7.7:1
+    },
+  },
   twin_health: {
     name: 'Twin Health',
     // salutation unset → defaults to "Hey! Twin Health"
