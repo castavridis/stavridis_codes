@@ -91,6 +91,8 @@ type LandingPageProps = {
   // Role-specific résumé PDF the Header's Resume link opens. Resolved in
   // app.tsx from the active role (see role-context.ROLE_RESUME).
   resumeHref?: string;
+  // Company-specific cover letter PDF, shown left of Résumé when present.
+  coverLetterHref?: string;
 };
 
 export default function LandingPage({
@@ -111,6 +113,7 @@ export default function LandingPage({
   companySalutationColors,
   roleLabel = 'Designer and Engineer',
   resumeHref,
+  coverLetterHref,
 }: LandingPageProps = {}): React.ReactElement {
   // -----------------------------------------------------------------------
   // Weather / location state. Lifted from the legacy hero so the PresetWidget
@@ -461,7 +464,7 @@ export default function LandingPage({
       >
         <div className="bg-washes-paper relative">
           <div className="mx-auto flex w-full max-w-[1104px] items-center justify-between px-[16px] py-[16px] md:px-0">
-            <Header paintActive={paintActive} resumeHref={resumeHref} />
+            <Header paintActive={paintActive} resumeHref={resumeHref} coverLetterHref={coverLetterHref} />
           </div>
           <div
             className="pointer-events-none absolute left-0 right-0 top-full h-[8px]"
@@ -538,7 +541,7 @@ export default function LandingPage({
               `paintActive` swaps the name + nav links for the paintbrush
               pigment swatches; Contact Me stays solid. */}
           <div className="absolute left-[16px] right-[16px] top-[16.17px] z-20 flex items-center justify-between">
-            <Header paintActive={paintActive} resumeHref={resumeHref} />
+            <Header paintActive={paintActive} resumeHref={resumeHref} coverLetterHref={coverLetterHref} />
           </div>
 
           {/* PaintBrush overlay — pointer events target the washesRef

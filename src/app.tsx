@@ -353,6 +353,7 @@ export function App() {
           companySalutationColors={company?.salutation_colors}
           roleLabel={roleLabel}
           resumeHref={resumeHref}
+          coverLetterHref={company?.cover_letter}
         />
       </div>
 

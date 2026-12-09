@@ -12,6 +12,9 @@ type HeaderProps = {
   // Role-specific résumé PDF (see role-context.ROLE_RESUME). When set, the
   // Resume nav link is shown and opens this PDF in a new tab.
   resumeHref?: string;
+  // Company-specific cover letter PDF (companies.ts `cover_letter`). When
+  // set, a Cover Letter link renders just left of the Résumé link.
+  coverLetterHref?: string;
   // v2 paint mode (Figma `Landing Page – Paint 00/01/02`, nodes 4003:23338,
   // 4008:30723, 4008:32853). When true:
   //   - Name text ("C Stavridis"), About/Experiments/Resume links fade to 0.
@@ -128,6 +131,7 @@ export default function Header({
   onExperimentsClick,
   onResumeClick,
   resumeHref,
+  coverLetterHref,
   paintActive = false,
 }: HeaderProps) {
   const brushColor = usePaintStore((s) => s.brushColor);
@@ -211,6 +215,18 @@ export default function Header({
         <a href="#about" onClick={onAboutClick} style={fadeOutStyle} className="type-nav text-black underline decoration-solid [text-underline-position:from-font]">About</a>
         <a href="#experiments" onClick={onExperimentsClick} style={fadeOutStyle} className="type-nav text-black underline decoration-solid [text-underline-position:from-font]">Experiments</a>
         */}
+        {coverLetterHref ? (
+          <a
+            href={coverLetterHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={fadeOutStyle}
+            className="type-nav text-black underline decoration-solid [text-underline-position:from-font]"
+          >
+            Cover Letter
+            <ArrowUpRight className="inline-block ml-1" size={12} strokeWidth={2.5} aria-hidden />
+          </a>
+        ) : null}
         {resumeHref ? (
           // Opens the role-specific résumé PDF (default / pd / de) in a new
           // tab. onResumeClick stays available for optional analytics.
