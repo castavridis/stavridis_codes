@@ -6,7 +6,7 @@ import { Analytics } from '@vercel/analytics/react';
 import LandingPage from './features/landing/index.js';
 import SheetOverlay from './components/anim/SheetOverlay.js';
 import GpuPausePill from './components/GpuPausePill.js';
-import { getCompany, type CompanyConfig, type SealColors } from './features/companies/companies.js';
+import { getCompany, sealNameOf, type CompanyConfig, type SealColors } from './features/companies/companies.js';
 import { getStoredCompany, setStoredCompany, clearStoredCompany } from './features/companies/company-context.js';
 import {
   getStoredRole,
@@ -348,6 +348,7 @@ export function App() {
           heroSlugs={company?.heroSlugs}
           featuredProjectSlugs={company?.featuredProjects}
           companySeal={company?.seal}
+          companySealName={company ? sealNameOf(company) : undefined}
           companySalutation={company?.salutation}
           companySalutationColors={company?.salutation_colors}
           roleLabel={roleLabel}
@@ -375,7 +376,7 @@ export function App() {
             onBack={handleCloseProject}
             stampCompanyName={
               company?.featuredProjects?.includes(renderedProjectSlug)
-                ? company.name
+                ? sealNameOf(company)
                 : undefined
             }
             stampSeal={

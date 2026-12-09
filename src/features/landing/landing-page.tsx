@@ -74,6 +74,9 @@ type LandingPageProps = {
   // Seal text/disc colors for this company. See CompanyConfig.seal.
   // Undefined → RotatingSeal falls back to its defaults (Hansa Yellow).
   companySeal?: SealColors;
+  // Text curved around the seal (CompanyConfig.seal_name ?? name).
+  // Undefined → falls back to `company`.
+  companySealName?: string;
   // Per-company greeting override (CompanyConfig.salutation). When unset
   // the chip defaults to `Hey! {company}`.
   companySalutation?: string;
@@ -96,6 +99,7 @@ export default function LandingPage({
   paused = false,
   transitioning: _transitioning = false,
   company,
+  companySealName,
   companySlug,
   blurb,
   onDismiss,
@@ -796,7 +800,7 @@ export default function LandingPage({
             slugs={featuredSlugs}
             heroSlugs={heroSlugs}
             featuredProjectSlugs={featuredProjectSlugs}
-            stampCompanyName={company}
+            stampCompanyName={companySealName ?? company}
             stampSeal={companySeal}
           />
         </div>

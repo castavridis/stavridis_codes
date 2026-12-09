@@ -79,7 +79,16 @@ export type CompanyConfig = {
   role?: Role;
   colors?: CompanyColors;
   seal?: SealColors;
+  // `seal_name` — short name for the rotating seal's curved perimeter text,
+  // for companies whose full `name` is too long to fit (e.g. 'APFM' for
+  // 'A Place for Mom'). Unset → the seal uses `name`. See sealNameOf.
+  seal_name?: string;
 };
+
+// The text the rotating seal curves around its perimeter for a company.
+export function sealNameOf(company: CompanyConfig): string {
+  return company.seal_name ?? company.name;
+}
 
 // NOTE: `colors` is populated only where a real brand value could be
 // sourced. Still missing (no public palette found — add manually from the
@@ -90,6 +99,7 @@ export type CompanyConfig = {
 export const companies: Record<string, CompanyConfig> = {
   apfm: {
     name: 'A Place for Mom',
+    seal_name: 'APFM',
     // salutation unset → defaults to "Hey! A Place for Mom"
     salutation_colors: {
       foreground_color: 'rgb(255, 255, 255)',

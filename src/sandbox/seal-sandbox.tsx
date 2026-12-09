@@ -1,9 +1,9 @@
 import FloretteSeal from '../components/FloretteSeal.js';
 import RotatingSeal from '../components/RotatingSeal.js';
 import Text from '../components/Text.js';
-import { companies } from '../features/companies/companies.js';
+import { companies, sealNameOf } from '../features/companies/companies.js';
 
-const COMPANY_NAMES = Object.values(companies).map((c) => c.name);
+const COMPANY_NAMES = Object.values(companies).map(sealNameOf);
 
 export default function SealSandbox() {
   return (
