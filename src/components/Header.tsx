@@ -215,13 +215,15 @@ export default function Header({
         <a href="#about" onClick={onAboutClick} style={fadeOutStyle} className="type-nav text-black underline decoration-solid [text-underline-position:from-font]">About</a>
         <a href="#experiments" onClick={onExperimentsClick} style={fadeOutStyle} className="type-nav text-black underline decoration-solid [text-underline-position:from-font]">Experiments</a>
         */}
+        {/* Cover Letter + Résumé share a tighter 16px group. */}
+        <span className="inline-flex items-center gap-[16px]">
         {coverLetterHref ? (
           <a
             href={coverLetterHref}
             target="_blank"
             rel="noopener noreferrer"
             style={fadeOutStyle}
-            className="type-nav whitespace-nowrap rounded-sm bg-washes-paper px-[9px] py-[5px] text-black underline decoration-solid [text-underline-position:from-font]"
+            className="type-nav whitespace-nowrap rounded-sm bg-washes-paper px-[9px] py-[6px] text-black no-underline"
           >
             Cover Letter
             <ArrowUpRight className="inline-block ml-1" size={12} strokeWidth={2.5} aria-hidden />
@@ -236,12 +238,13 @@ export default function Header({
             rel="noopener noreferrer"
             onClick={onResumeClick}
             style={fadeOutStyle}
-            className="type-nav whitespace-nowrap rounded-sm bg-washes-paper px-[9px] py-[5px] text-black underline decoration-solid [text-underline-position:from-font]"
+            className="type-nav whitespace-nowrap rounded-sm bg-washes-paper px-[9px] py-[6px] text-black no-underline"
           >
             Résumé
             <ArrowUpRight className="inline-block ml-1" size={12} strokeWidth={2.5} aria-hidden />
           </a>
         ) : null}
+        </span>
         <a href="mailto:hey.c@stavridis.codes?subject=Hey C!" className="bg-confetti-black font-mono rounded-sm text-washes-paper px-[9px] py-[5px] text-xs">Contact Me</a>
       </nav>
     </>
