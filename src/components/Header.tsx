@@ -221,7 +221,7 @@ export default function Header({
             target="_blank"
             rel="noopener noreferrer"
             style={fadeOutStyle}
-            className="type-nav text-black underline decoration-solid [text-underline-position:from-font]"
+            className="type-nav whitespace-nowrap rounded-sm bg-washes-paper px-[9px] py-[5px] text-black underline decoration-solid [text-underline-position:from-font]"
           >
             Cover Letter
             <ArrowUpRight className="inline-block ml-1" size={12} strokeWidth={2.5} aria-hidden />
@@ -236,7 +236,7 @@ export default function Header({
             rel="noopener noreferrer"
             onClick={onResumeClick}
             style={fadeOutStyle}
-            className="type-nav text-black underline decoration-solid [text-underline-position:from-font]"
+            className="type-nav whitespace-nowrap rounded-sm bg-washes-paper px-[9px] py-[5px] text-black underline decoration-solid [text-underline-position:from-font]"
           >
             Résumé
             <ArrowUpRight className="inline-block ml-1" size={12} strokeWidth={2.5} aria-hidden />
