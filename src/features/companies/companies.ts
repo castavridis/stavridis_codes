@@ -2,7 +2,7 @@ import type { Role } from '../role/role-context.js';
 
 // `featuredSlugs` — ordered list of FeaturedWork card slugs to show for
 // this company. Slugs must match `PROJECTS` in featured-work.tsx
-// (`caresignal-platform`, `fracta`, `sqshbook`, `caresignal-ai`). When
+// (`caresignal-member-enrollment`, `caresignal-clinician-app`, `sqshbook`, `fracta`, …). When
 // absent, FeaturedWork renders its canonical 4 in canonical order.
 //
 // `heroSlugs` — ordered projects to lead Featured Work as full-width,
@@ -247,8 +247,8 @@ export const companies: Record<string, CompanyConfig> = {
   },
   hagerty: {
     name: 'Hagerty',
-    featuredSlugs: ['caresignal-platform', 'sqshbook', 'fracta', 'caresignal-ai'],
-    featuredProjects: ['caresignal-platform'],
+    featuredSlugs: ['caresignal-clinician-app', 'sqshbook', 'fracta', 'caresignal-ai'],
+    featuredProjects: ['caresignal-clinician-app'],
     salutation_colors: {
       foreground_color: '#ffffff',
       background_color: 'rgb(6, 141, 202)',
@@ -260,7 +260,7 @@ export const companies: Record<string, CompanyConfig> = {
   },
   little_plains: {
     name: 'Little Plains',
-    featuredSlugs: ['caresignal-ai', 'caresignal-brand', 'caresignal-platform', 'sqshbook'],
+    featuredSlugs: ['caresignal-ai', 'caresignal-brand', 'caresignal-clinician-app', 'sqshbook'],
     featuredProjects: ['caresignal-ai', 'caresignal-brand'],
     salutation_colors: {
       foreground_color: '#FFFFFF',
@@ -274,8 +274,8 @@ export const companies: Record<string, CompanyConfig> = {
   },
   thatch: {
     name: 'Thatch',
-    featuredSlugs: ['caresignal-platform', 'caresignal-ai', 'sqshbook', 'fracta'],
-    featuredProjects: ['caresignal-platform', 'caresignal-ai'],
+    featuredSlugs: ['caresignal-clinician-app', 'caresignal-ai', 'sqshbook', 'fracta'],
+    featuredProjects: ['caresignal-clinician-app', 'caresignal-ai'],
     salutation_colors: {
       foreground_color: 'rgb(255,255,255)',
       background_color: 'rgb(98,0,198)',
@@ -288,7 +288,7 @@ export const companies: Record<string, CompanyConfig> = {
   },
   nexhealth: {
     name: 'NexHealth',
-    featuredProjects: ['caresignal-platform'],
+    featuredProjects: ['caresignal-clinician-app'],
     salutation_colors: {
       foreground_color: 'rgb(255,255,255)',
       background_color: 'rgb(0,0,0)',
@@ -301,7 +301,7 @@ export const companies: Record<string, CompanyConfig> = {
   },
   upstatement: {
     name: 'Upstatement',
-    featuredSlugs: ['caresignal-ai', 'caresignal-platform', 'fracta', 'sqshbook'],
+    featuredSlugs: ['caresignal-ai', 'caresignal-clinician-app', 'fracta', 'sqshbook'],
     featuredProjects: ['caresignal-ai'],
     salutation_colors: {
       foreground_color: 'rgb(255,255,255)',
@@ -314,8 +314,8 @@ export const companies: Record<string, CompanyConfig> = {
   },
   decimals: {
     name: 'Decimals',
-    featuredSlugs: ['caresignal-platform', 'fracta', 'sqshbook', 'caresignal-ai'],
-    featuredProjects: ['caresignal-platform'],
+    featuredSlugs: ['caresignal-clinician-app', 'fracta', 'sqshbook', 'caresignal-ai'],
+    featuredProjects: ['caresignal-clinician-app'],
     salutation_colors: {
       foreground_color: '#4d4638',
       background_color: 'rgb(233,195,185)',
@@ -327,19 +327,19 @@ export const companies: Record<string, CompanyConfig> = {
   },
   civai: {
     name: 'CivAI',
-    featuredSlugs: ['caresignal-ai', 'caresignal-platform', 'fracta'],
+    featuredSlugs: ['caresignal-ai', 'caresignal-clinician-app', 'fracta'],
     featuredProjects: ['fracta'],
     role: 'pd',
   },
   ramp: {
     name: 'Ramp',
     colors: { brand: '#E4F222', light: '#FFFFFF', dark: '#1F1F1F' },
-    featuredProjects: ['caresignal-platform'],
+    featuredProjects: ['caresignal-clinician-app'],
     role: 'de',
   },
   li: {
     name: 'You',
-    featuredSlugs:['caresignal-ai', 'caresignal-platform', 'sqshbook', 'fracta'],
+    featuredSlugs:['caresignal-ai', 'caresignal-clinician-app', 'sqshbook', 'fracta'],
     featuredProjects: ['caresignal-ai'],
     salutation_colors: {
       foreground_color: 'rgb(255,255,255)',
@@ -352,7 +352,7 @@ export const companies: Record<string, CompanyConfig> = {
   },
   riffle: {
     name: 'Riffle',
-    featuredProjects: ['caresignal-platform'],
+    featuredProjects: ['caresignal-clinician-app'],
     salutation_colors: {
       foreground_color: 'rgb(255,255,255)',
       background_color: 'rgb(0,0,0)',
@@ -365,17 +365,17 @@ export const companies: Record<string, CompanyConfig> = {
   stripe: {
     name: 'Stripe',
     colors: { brand: '#635BFF', light: '#F6F9FC', dark: '#0A2540' },
-    featuredSlugs: ['caresignal-ai', 'caresignal-platform', 'fracta', 'sqshbook'],
+    featuredSlugs: ['caresignal-ai', 'caresignal-clinician-app', 'fracta', 'sqshbook'],
     role: 'pd',
   },
   atomicdust: {
     name: 'Atomicdust',
-    featuredSlugs: ['caresignal-platform', 'caresignal-ai', 'sqshbook', 'fracta'],
+    featuredSlugs: ['caresignal-clinician-app', 'caresignal-ai', 'sqshbook', 'fracta'],
   },
   instrumentl: {
     name: 'Instrumentl',
-    featuredSlugs: ['caresignal-platform', 'caresignal-brand', 'sqshbook', 'caresignal-ai'],
-    featuredProjects: ['caresignal-platform', 'caresignal-brand'],
+    featuredSlugs: ['caresignal-clinician-app', 'caresignal-brand', 'sqshbook', 'caresignal-ai'],
+    featuredProjects: ['caresignal-clinician-app', 'caresignal-brand'],
     role: 'pd',
     // colors: {
     //   brand: 'rgb(255, 79, 43)',
@@ -398,7 +398,7 @@ export const companies: Record<string, CompanyConfig> = {
   ashby: {
     name: 'Ashby',
     colors: { brand: '#5D4ED6', light: '#FFFFFF', dark: '#141415' },
-    featuredSlugs: ['caresignal-platform', 'caresignal-ai', 'fracta', 'sqshbook'],
+    featuredSlugs: ['caresignal-clinician-app', 'caresignal-ai', 'fracta', 'sqshbook'],
     role: 'de', // also has a Senior PD role — flip to 'pd' if applying to that
   },
   vercel: {
@@ -413,7 +413,7 @@ export const companies: Record<string, CompanyConfig> = {
   },
   vvd: {
     name: 'vvd',
-    featuredSlugs: ['caresignal-ai', 'caresignal-platform', 'fracta', 'sqshbook'],
+    featuredSlugs: ['caresignal-ai', 'caresignal-clinician-app', 'fracta', 'sqshbook'],
     role: 'de',
   },
   weedmaps: {
@@ -441,15 +441,15 @@ export const companies: Record<string, CompanyConfig> = {
       foreground_color: 'rgb(88, 237, 162)',
       background_color: 'rgb(3, 87, 72)',
     },
-    featuredSlugs: ['caresignal-platform', 'caresignal-brand', 'caresignal-ai', 'sqshbook', 'fracta'],
-    featuredProjects: ['caresignal-platform', 'caresignal-brand'],
+    featuredSlugs: ['caresignal-clinician-app', 'caresignal-brand', 'caresignal-ai', 'sqshbook', 'fracta'],
+    featuredProjects: ['caresignal-clinician-app', 'caresignal-brand'],
     role: 'pd',
   },
   counsel_health: {
     name: 'Counsel Health',
     resume: '/resumes/C-Stavridis-Resume_Counsel-Health.pdf',
-    featuredSlugs: ['caresignal-platform', 'caresignal-brand', 'caresignal-ai', 'sqshbook'],
-    featuredProjects: ['caresignal-platform', 'caresignal-brand'],
+    featuredSlugs: ['caresignal-clinician-app', 'caresignal-brand', 'caresignal-ai', 'sqshbook'],
+    featuredProjects: ['caresignal-clinician-app', 'caresignal-brand'],
     colors: {
       brand: '#243866',
       light: 'rgb(215, 221, 197)',
@@ -469,19 +469,19 @@ export const companies: Record<string, CompanyConfig> = {
     name: 'Flatiron Health',
     // medium confidence — verify against brand.flatiron.com
     colors: { brand: '#5051DB', light: '#3882F5', dark: '#5051DB' },
-    featuredSlugs: ['caresignal-platform', 'caresignal-ai', 'fracta', 'sqshbook'],
+    featuredSlugs: ['caresignal-clinician-app', 'caresignal-ai', 'fracta', 'sqshbook'],
     role: 'pd',
   },
   headway: {
     name: 'Headway',
     // low confidence — palette only, verify against headway.co
     colors: { brand: '#74E4C4', light: '#A3B9E2', dark: '#213843' },
-    featuredSlugs: ['caresignal-ai', 'caresignal-platform', 'fracta', 'sqshbook'],
+    featuredSlugs: ['caresignal-ai', 'caresignal-clinician-app', 'fracta', 'sqshbook'],
     role: 'pd',
   },
   hume: {
     name: 'Hume AI',
-    featuredSlugs: ['caresignal-ai', 'caresignal-platform', 'fracta', 'sqshbook'],
+    featuredSlugs: ['caresignal-ai', 'caresignal-clinician-app', 'fracta', 'sqshbook'],
     role: 'pd',
   },
 
@@ -496,7 +496,7 @@ export const companies: Record<string, CompanyConfig> = {
 	ambrook: {
 		name: 'Ambrook',
 		resume: '/resumes/C-Stavridis-Resume_Ambrook.pdf',
-		featuredSlugs: ['caresignal-platform', 'fracta', 'caresignal-brand', 'sqshbook'],
+		featuredSlugs: ['caresignal-clinician-app', 'fracta', 'caresignal-brand', 'sqshbook'],
 		featuredProjects: ['fracta'],
 		colors: {
 			brand: 'rgb(67, 79, 64)',
