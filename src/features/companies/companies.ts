@@ -339,8 +339,9 @@ export const companies: Record<string, CompanyConfig> = {
   },
   li: {
     name: 'You',
-    featuredSlugs:['caresignal-ai', 'caresignal-clinician-app', 'sqshbook', 'fracta'],
-    featuredProjects: ['caresignal-ai'],
+    featuredSlugs:['caresignal-member-enrollment', 'caresignal-clinician-app', 'sqshbook'],
+    featuredProjects: ['caresignal-member-enrollment'],
+    heroSlugs: ['caresignal-member-enrollment'],
     salutation_colors: {
       foreground_color: 'rgb(255,255,255)',
       background_color: 'rgb(45,100,188)',
