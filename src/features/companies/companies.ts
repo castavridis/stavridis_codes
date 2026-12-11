@@ -272,19 +272,27 @@ export const companies: Record<string, CompanyConfig> = {
     },
     role: 'de',
   },
-  thatch: {
+   thatch: {
     name: 'Thatch',
-    featuredSlugs: ['caresignal-clinician-app', 'caresignal-ai', 'sqshbook', 'fracta'],
-    featuredProjects: ['caresignal-clinician-app', 'caresignal-ai'],
+    // salutation unset → defaults to "Hey! Thatch"
     salutation_colors: {
-      foreground_color: 'rgb(255,255,255)',
-      background_color: 'rgb(98,0,198)',
+      foreground_color: 'rgb(252, 251, 248)', // cream, their button text
+      background_color: 'rgb(243, 22, 22)', // --brand-500, logo and "Get started" red; APCA Lc 69.7
+    },
+    resume: '/resumes/C-Stavridis_Thatch_Resume.pdf', // CHECK path
+    featuredSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app', 'sqshbook', 'fracta'],
+    featuredProjects: ['caresignal-member-enrollment'],
+    heroSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app'],
+    role: 'pd',
+    colors: {
+      brand: 'rgb(243, 22, 22)', // --brand-500; as text on white Lc 66.8
+      light: 'rgb(255, 232, 231)', // --red-100
+      dark: 'rgb(48, 43, 40)', // warm charcoal, their dark surfaces and logo on light
     },
     seal: {
-      foreground_color: 'rgb(255,255,255)',
-      background_color: 'rgb(0,0,0)',
+      foreground_color: 'rgb(252, 251, 248)', // cream
+      background_color: 'rgb(48, 43, 40)', // warm charcoal; APCA Lc 101.0
     },
-    role: 'pd',
   },
   nexhealth: {
     name: 'NexHealth',
