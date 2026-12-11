@@ -449,8 +449,9 @@ export const companies: Record<string, CompanyConfig> = {
   counsel_health: {
     name: 'Counsel Health',
     resume: '/resumes/C-Stavridis-Resume_Counsel-Health.pdf',
-    featuredSlugs: ['caresignal-clinician-app', 'caresignal-brand', 'caresignal-ai', 'sqshbook'],
-    featuredProjects: ['caresignal-clinician-app', 'caresignal-brand'],
+    featuredSlugs: ['caresignal-member-enrollment', 'caresignal-clinician-app', 'fracta', 'sqshbook'],
+    featuredProjects: ['caresignal-clinician-app'],
+    heroSlugs: ['caresignal-clinician-app', 'caresignal-member-enrollment'],
     colors: {
       brand: '#243866',
       light: 'rgb(215, 221, 197)',
